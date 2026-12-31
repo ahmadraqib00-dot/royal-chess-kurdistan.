@@ -2,94 +2,97 @@
 <html lang="ku" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#090d12">
-  <meta name="description" content="Royal Chess Kurdistan — یاریی شەترەنج بە زمانی کوردی">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090e13">
+  <meta name="description" content="Royal Chess Kurdistan — شەترەنج بە زمانی کوردی">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
+  <title>ROYAL CHESS KURDISTAN</title>
   <link rel="stylesheet" href="style.css">
-  <title>Royal Chess Kurdistan</title>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="Royal Chess Kurdistan">
-      <span class="brand-mark">♞</span>
-      <span><b>ROYAL CHESS</b><small>KURDISTAN</small></span>
-    </a>
-    <button class="icon-btn" id="soundBtn" aria-label="دەنگ">♫</button>
+    <a class="brand" href="#" id="brandHome"><span class="brand-mark">♞</span><span><b>ROYAL CHESS</b><small>KURDISTAN</small></span></a>
+    <span class="top-tag">♛ شانشینی شەترەنج</span>
   </header>
 
   <main>
-    <section class="hero" id="homeScreen">
-      <div class="hero-copy">
-        <div class="eyebrow"><span></span> شانشینی شەترەنج</div>
-        <h1>یارییەکەی خۆت<br><em>بە شێوەیەکی شاهانە</em></h1>
-        <p class="intro">بەخێربێیت بۆ Royal Chess Kurdistan؛ شوێنێک بۆ بیرکردنەوە، پلاندانان و بردنەوە.</p>
-        <div class="hero-actions">
-          <button class="primary-btn" id="startBtn"><span>♟</span> دەستپێکردنی یاری</button>
-          <button class="secondary-btn" id="howBtn">فێربوونی یاساکان</button>
-        </div>
-        <div class="stats">
-          <div><strong>1200</strong><small>پلەی دەستپێک</small></div>
-          <i></i>
-          <div><strong>♛</strong><small>شانشینی شەترەنج</small></div>
-          <i></i>
-          <div><strong>∞</strong><small>هەلی نوێ</small></div>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="شەترەنجی شاهانە">
-        <div class="halo"></div>
-        <div class="flag-ribbon"><span></span><b>کوردستان</b></div>
-        <div class="mini-board" aria-hidden="true">
-          <div>♜</div><div>♞</div><div>♝</div><div>♛</div>
-          <div>♟</div><div>♟</div><div>♟</div><div>♟</div>
-          <div>♙</div><div>♙</div><div>♙</div><div>♙</div>
-          <div>♖</div><div>♘</div><div>♗</div><div>♔</div>
-        </div>
-        <div class="gold-orbit"></div>
-      </div>
-    </section>
-
-    <section class="menu-section" id="menuSection">
-      <div class="section-heading"><span>هەڵبژاردەکان</span><small>یارییەکەت هەڵبژێرە</small></div>
-      <div class="menu-grid">
-        <button class="menu-card featured" id="localBtn"><span class="menu-icon">♟</span><span><b>دوو کەس لەسەر یەک ئامێر</b><small>لەگەڵ هاوڕێکەت یاری بکە</small></span><strong>←</strong></button>
-        <button class="menu-card" id="aiBtn"><span class="menu-icon">♛</span><span><b>دژ بە زیرەکی دەستکرد</b><small>تواناکانت تاقی بکەرەوە</small></span><strong>←</strong></button>
-        <button class="menu-card" id="rulesBtn"><span class="menu-icon">♜</span><span><b>فێربوونی یاساکان</b><small>جوڵە و یاسای پارچەکان</small></span><strong>←</strong></button>
-      </div>
-    </section>
-
-    <section class="game-wrap hidden" id="gameScreen">
-      <div class="game-heading">
-        <button class="back-btn" id="backBtn">→ گەڕانەوە</button>
-        <div><span class="eyebrow">ROYAL ARENA</span><h2 id="gameTitle">مەیدانی یاری</h2></div>
-        <button class="secondary-btn compact" id="flipBtn">گۆڕینی ئاراستە</button>
-      </div>
-      <div class="game-layout">
-        <div class="board-frame"><div class="board" id="board" aria-label="تەختەی شەترەنج"></div></div>
-        <aside class="game-panel">
-          <div class="turn-card"><small>نۆرەی ئێستا</small><strong id="turnText">سپێیەکان</strong><span id="statusText">یاری دەستی پێکردووە</span></div>
-          <div class="panel-title">جوڵەکان</div>
-          <ol id="moveList" class="move-list"><li>هێشتا هیچ جوڵەیەک نەکراوە</li></ol>
-          <div class="panel-actions">
-            <button class="secondary-btn" id="undoBtn">گەڕاندنەوەی جوڵە</button>
-            <button class="primary-btn" id="newBtn">یاریی نوێ</button>
+    <section id="homeScreen" class="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> مەیدانی شەترەنجی کوردستان</div>
+          <h1>یارییەکەت<br><em>بە شێوەیەکی شاهانە</em></h1>
+          <p>بەخێربێیت بۆ Royal Chess Kurdistan؛ تواناکانت تاقی بکەرەوە و ببە بە پاڵەوانی تەختەکە.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-gold" id="startLocal">♟ یاری لەگەڵ هاوڕێ</button>
+            <button class="btn btn-outline" id="startAI">♛ یاری دژ بە AI</button>
           </div>
-          <p class="note">ئەم وەشانە بۆ یاریی ناوخۆییە؛ یاریی ئۆنلاین و هاوکێشەی بەهێزتر لە قۆناغی داهاتوودا زیاد دەکرێن.</p>
+          <div class="facts"><span><b>♜</b> یاسای تەواوی شەترەنج</span><span><b>∞</b> یاریی بێ سنوور</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"></div><div class="hero-board">
+            <span>♜</span><span>♞</span><span>♝</span><span>♛</span>
+            <span>♟</span><span>♟</span><span>♟</span><span>♟</span>
+            <span>♙</span><span>♙</span><span>♙</span><span>♙</span>
+            <span>♖</span><span>♘</span><span>♗</span><span>♔</span>
+          </div><div class="art-label">ROYAL ARENA · KURDISTAN</div>
+        </div>
+      </div>
+      <section class="choice">
+        <div class="section-head"><h2>هەڵبژاردەکانی یاری</h2><span>یارییەکەت هەڵبژێرە</span></div>
+        <div class="choice-grid">
+          <button class="choice-card" id="localCard"><span class="choice-icon">♟</span><span><b>دوو کەس لەسەر یەک ئامێر</b><small>لەگەڵ هاوڕێکەت یاری بکە</small></span><strong>←</strong></button>
+          <button class="choice-card" id="aiCard"><span class="choice-icon">♛</span><span><b>دژ بە زیرەکی دەستکرد</b><small>تواناکانت تاقی بکەرەوە</small></span><strong>←</strong></button>
+          <button class="choice-card" id="rulesCard"><span class="choice-icon">♜</span><span><b>فێربوونی یاساکان</b><small>ڕوونکردنەوەی جوڵەی پارچەکان</small></span><strong>←</strong></button>
+        </div>
+      </section>
+    </section>
+
+    <section id="gameScreen" class="game-screen hidden">
+      <div class="game-head">
+        <button class="btn btn-outline btn-small" id="backBtn">→ گەڕانەوە</button>
+        <div><div class="eyebrow">ROYAL ARENA</div><h2 id="gameTitle">مەیدانی یاری</h2></div>
+        <button class="btn btn-outline btn-small" id="flipBtn">⇅ گۆڕینی ئاراستە</button>
+      </div>
+      <div class="game-grid">
+        <div class="board-column">
+          <div class="player-strip" id="topPlayer"><span class="player-dot black"></span><b>ڕەشەکان</b><span id="blackCaptured" class="captured"></span></div>
+          <div class="board-shell"><div id="board" class="board" role="grid" aria-label="تەختەی شەترەنج"></div></div>
+          <div class="player-strip"><span class="player-dot white"></span><b>سپێیەکان</b><span id="whiteCaptured" class="captured"></span></div>
+        </div>
+        <aside class="side-panel">
+          <div class="status-card"><small>نۆرەی ئێستا</small><strong id="turnText">سپێیەکان</strong><p id="statusText">ئامادەی یارییە</p></div>
+          <div class="panel-block"><h3>جوڵەکان</h3><ol id="moveList" class="move-list"><li>هێشتا جوڵەیەک نەکراوە</li></ol></div>
+          <div class="panel-buttons">
+            <button class="btn btn-outline" id="undoBtn">↶ گەڕاندنەوە</button>
+            <button class="btn btn-gold" id="newBtn">یاریی نوێ</button>
+          </div>
+          <p class="hint">سەرباز کاتێک دەگاتە کۆتایی تەختە، دەبێتە وەزیر. جوڵەی نایاسایی ڕێگەی پێ نادرێت.</p>
+          <div class="mode-pill" id="modePill">یاریی دوو کەسی</div>
         </aside>
       </div>
     </section>
 
-    <section class="info-panel hidden" id="infoPanel">
-      <button class="close-info" id="closeInfo">×</button>
+    <section id="rulesPanel" class="rules-panel hidden">
+      <button class="close-rules" id="closeRules">×</button>
       <h2>کورتەی یاساکانی شەترەنج</h2>
-      <p>هەر پارچەیەک جوڵەی تایبەتی خۆی هەیە. ئامانج ئەوەیە شاژی بەرامبەر بکەیتە ژێر هێرشی مات، بە شێوەیەک کە هیچ ڕزگاربوونێکی نەبێت.</p>
-      <ul><li><b>شا:</b> یەک خانە لە هەر ئاراستەیەک.</li><li><b>وەزیر:</b> بە هێڵی ڕاست یان لار، هەرچەند خانەیەک.</li><li><b>ڕووک:</b> تەنها بە هێڵی ڕاست.</li><li><b>فیل:</b> تەنها بە هێڵی لار.</li><li><b>ئەسپ:</b> بە شێوەی L و دەتوانێت بەسەر پارچەکاندا باز بدات.</li><li><b>سەرباز:</b> بەرەوپێش دەڕوات و بە لار دەگرێت.</li></ul>
-      <p class="muted">یاساکانی جوڵە لە تەختەکەدا بە شێوەی ئۆتۆماتیکی پارێزراون.</p>
+      <p>ئامانج ئەوەیە شاژی بەرامبەر بکەیتە ژێر هێرشی مات، بە شێوەیەک هیچ ڕزگاربوونێکی نەبێت.</p>
+      <ul>
+        <li><b>شا:</b> یەک خانە لە هەر ئاراستەیەک.</li>
+        <li><b>وەزیر:</b> بە هێڵی ڕاست یان لار، هەرچەند خانەیەک.</li>
+        <li><b>ڕووک:</b> تەنها بە هێڵی ڕاست.</li>
+        <li><b>فیل:</b> تەنها بە هێڵی لار.</li>
+        <li><b>ئەسپ:</b> بە شێوەی L و دەتوانێت بەسەر پارچەکاندا باز بدات.</li>
+        <li><b>سەرباز:</b> بەرەوپێش دەڕوات و بە لار دەگرێت.</li>
+      </ul>
+      <p class="muted">یاساکانی کیش، کیشمات، قەڵاکردن و گۆڕینی سەرباز لە یاری جێبەجێ دەکرێن.</p>
     </section>
   </main>
   <footer><span>♛ ROYAL CHESS KURDISTAN</span><small>دروستکراوە بۆ خۆشەویستانی شەترەنج</small></footer>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <div id="toast" class="toast hidden" role="status"></div>
   <script src="app.js"></script>
+  <script>if("serviceWorker" in navigator && location.protocol.startsWith("http")) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script>
 </body>
 </html>
