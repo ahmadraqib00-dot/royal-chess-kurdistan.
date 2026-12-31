@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmadraqib00-dot.github.io/royal-chess-kurdistan./sitemap.xml
